@@ -1,0 +1,2 @@
+average_queue,total_waiting,throughput,cumulative_reward,controller,execution_time_seconds,action_0_count,action_1_count,action_0_percentage,action_1_percentage,scenario,mode,seed,steps
+583.79,117555,797,-116807.8004693985,DQN,0.13557810000020254,209,591,26.125,73.875,high,cooperative,789,200

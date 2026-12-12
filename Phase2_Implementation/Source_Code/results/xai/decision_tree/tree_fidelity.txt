@@ -1,0 +1,7 @@
+Training samples: 7200
+Testing samples: 2400
+Training fidelity: 0.9888
+Testing fidelity: 0.9842
+
+Fidelity measures how accurately the decision tree imitates the PPO actions.
+It does not measure traffic-control performance.

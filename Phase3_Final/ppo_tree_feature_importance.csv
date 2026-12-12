@@ -1,0 +1,10 @@
+feature,tree_feature_importance
+Lane 0 Queue (NS),0.870613
+Green Elapsed,0.056266
+Neighbor 1 Queue,0.029975
+Current Phase,0.020582
+Neighbor 2 Queue,0.017367
+Lane 3 Queue (EW),0.003612
+Agent ID,0.001584
+Lane 1 Queue (EW),0.0
+Lane 2 Queue (NS),0.0

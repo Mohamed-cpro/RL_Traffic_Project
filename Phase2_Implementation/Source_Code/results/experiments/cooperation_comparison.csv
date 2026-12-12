@@ -1,0 +1,17 @@
+scenario,metric,cooperative_mean,independent_mean,independent_improvement_percent,winner
+low,average_queue,26.9,46.60099999999999,-73.23791821561336,Cooperative
+low,total_waiting,5634.2,9528.8,-69.12427673848993,Cooperative
+low,throughput,254.2,208.6,-17.938630999213217,Cooperative
+low,cumulative_reward,-5464.600048828125,-9382.8798828125,-71.70295719674203,Cooperative
+medium,average_queue,104.773,99.088,5.426016244643184,Independent
+medium,total_waiting,21720.2,20600.0,5.157411073562862,Independent
+medium,throughput,765.6,782.4,2.194357366771154,Independent
+medium,cumulative_reward,-21132.7599609375,-20001.399609375,5.353585398470169,Independent
+high,average_queue,569.566,569.566,0.0,Tie
+high,total_waiting,114710.0,114710.0,0.0,Tie
+high,throughput,796.8,796.8,0.0,Tie
+high,cumulative_reward,-113961.8203125,-113970.9625,-0.008022149413658856,Cooperative
+unbalanced,average_queue,427.64099999999996,373.532,12.652902785280173,Independent
+unbalanced,total_waiting,86192.4,75488.2,12.418960372376215,Independent
+unbalanced,throughput,664.2,781.8,17.705510388437204,Independent
+unbalanced,cumulative_reward,-85572.121875,-74768.4203125,12.625258467099327,Independent

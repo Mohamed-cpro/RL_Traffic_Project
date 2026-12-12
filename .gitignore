@@ -1,0 +1,117 @@
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+ENV/
+env_venv/
+.python-version
+
+# ==========================================
+# IDE AND EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+*.log
+*.tmp
+*.bak
+*.temp
+
+# ==========================================
+# PYTHON DEVELOPMENT
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# BACKUP DIRECTORIES
+# ==========================================
+models_original/
+results_original/
+backup/
+backups/
+
+# ==========================================
+# MODEL CHECKPOINTS
+# Keep only final demonstration models
+# ==========================================
+models/*
+
+!models/medium_cooperative_seed123/
+!models/medium_cooperative_seed123/**
+
+!models/ppo_medium_cooperative_seed123_normalized_v1/
+!models/ppo_medium_cooperative_seed123_normalized_v1/**
+
+# ==========================================
+# EXPERIMENTAL RESULTS
+# Ignore intermediate results
+# ==========================================
+results/*
+
+# Keep final comparison graphs
+!results/final_comparison/
+!results/final_comparison/**
+
+# Keep SHAP and Decision Tree explanations
+!results/xai/
+!results/xai/**
+
+# Keep baseline comparison
+!results/baselines/
+!results/baselines/medium_seed789.csv
+
+# Keep final DQN evaluation
+!results/dqn_evaluation/
+!results/dqn_evaluation/medium_cooperative_seed789/
+!results/dqn_evaluation/medium_cooperative_seed789/**
+
+# Keep final PPO evaluation
+!results/ppo_evaluation/
+!results/ppo_evaluation/final_medium_seed789/
+!results/ppo_evaluation/final_medium_seed789/**
+
+# Keep DQN training history
+!results/dqn_training.csv
+
+# Keep final normalized PPO training results
+!results/ppo_medium_cooperative_seed123_normalized_v1/
+!results/ppo_medium_cooperative_seed123_normalized_v1/**
+
+# ==========================================
+# DISTRIBUTION
+# ==========================================
+dist/
+build/
+*.egg-info/
+
+# ==========================================
+# SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example

@@ -1,0 +1,2 @@
+average_queue,total_waiting,throughput,cumulative_reward,execution_time_seconds,scenario,mode,seed
+87.205,18228,787,-17632.599609375,0.37949120000121184,medium,independent,456

@@ -1,0 +1,3 @@
+average_queue,total_waiting,throughput,cumulative_reward,execution_time_seconds,controller,scenario,steps,seed
+6.15,1553,323,-1326.1999998092651,0.0298,fixed_time,low,200,789
+4.935,1314,327,-1093.8999876379967,0.0314,actuated,low,200,789

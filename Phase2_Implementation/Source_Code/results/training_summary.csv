@@ -1,0 +1,5 @@
+metric,first_episodes_mean,last_episodes_mean
+cumulative_reward,-20039.7,-18915.56953125
+average_queue,99.326,93.66150000000002
+total_waiting,20639.1,19511.6
+throughput,773.9,779.3

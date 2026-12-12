@@ -1,0 +1,46 @@
+|--- Lane 0 Queue (NS) <= 0.50
+|   |--- Green Elapsed <= 5.50
+|   |   |--- Current Phase <= 0.50
+|   |   |   |--- Neighbor 2 Queue <= 37.50
+|   |   |   |   |--- Neighbor 1 Queue <= 4.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Neighbor 1 Queue >  4.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Neighbor 2 Queue >  37.50
+|   |   |   |   |--- class: 1
+|   |   |--- Current Phase >  0.50
+|   |   |   |--- Neighbor 1 Queue <= 6.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- Neighbor 1 Queue >  6.00
+|   |   |   |   |--- Lane 3 Queue (EW) <= 10.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Lane 3 Queue (EW) >  10.50
+|   |   |   |   |   |--- class: 0
+|   |--- Green Elapsed >  5.50
+|   |   |--- Agent ID <= 1.50
+|   |   |   |--- Lane 3 Queue (EW) <= 7.50
+|   |   |   |   |--- Neighbor 1 Queue <= 28.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Neighbor 1 Queue >  28.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Lane 3 Queue (EW) >  7.50
+|   |   |   |   |--- class: 0
+|   |   |--- Agent ID >  1.50
+|   |   |   |--- class: 0
+|--- Lane 0 Queue (NS) >  0.50
+|   |--- Green Elapsed <= 5.50
+|   |   |--- Neighbor 1 Queue <= 11.50
+|   |   |   |--- class: 1
+|   |   |--- Neighbor 1 Queue >  11.50
+|   |   |   |--- Current Phase <= 0.50
+|   |   |   |   |--- Neighbor 2 Queue <= 36.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Neighbor 2 Queue >  36.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Current Phase >  0.50
+|   |   |   |   |--- Neighbor 1 Queue <= 61.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Neighbor 1 Queue >  61.50
+|   |   |   |   |   |--- class: 1
+|   |--- Green Elapsed >  5.50
+|   |   |--- class: 1

@@ -1,0 +1,2 @@
+controller,average_queue,total_waiting,throughput,cumulative_reward,execution_time_seconds,action_0_count,action_1_count,action_0_percentage,action_1_percentage,scenario,mode,seed,model_seed,steps_completed
+PPO,309.81,62324,362,-62023.39999985695,0.4142702000008285,401,399,50.125,49.875,medium,cooperative,42,42,200

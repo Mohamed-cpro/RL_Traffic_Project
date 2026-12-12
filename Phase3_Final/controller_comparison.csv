@@ -1,0 +1,5 @@
+controller,average_queue,total_waiting,throughput,cumulative_reward,execution_time_seconds,scenario,mode,evaluation_seed,model_seed,steps
+Fixed Time,125.19,25814,776,-25194.7,0.0358,medium,cooperative,789,,200
+Actuated,117.545,24293,784,-23675.8,0.0358,medium,cooperative,789,,200
+DQN,122.385,25253,776,-24643.9,0.13,medium,cooperative,789,123.0,200
+PPO,305.57,61495,381,-61175.3,0.438,medium,cooperative,789,123.0,200
